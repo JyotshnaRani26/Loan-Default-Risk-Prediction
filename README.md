@@ -4,7 +4,18 @@ An end-to-end machine learning and MLOps project for predicting loan default ris
 
 The system combines predictive modeling, explainable AI, interactive dashboards, REST API development, containerization, experiment tracking, automated testing, continuous integration, and data drift monitoring.
 
+## Live Demo
 
+| Service | Access |
+|---|---|
+| Interactive Streamlit Application | [Launch Application](https://loan-default-risk-prediction2026.streamlit.app/) |
+| FastAPI REST API | [Access API](https://loan-default-risk-api-026v.onrender.com/) |
+| Interactive API Documentation | [Swagger UI](https://loan-default-risk-api-026v.onrender.com/docs) |
+| API Health Check | [Check Status](https://loan-default-risk-api-026v.onrender.com/health) |
+
+The application and API are deployed using Streamlit Community Cloud and Render, respectively.
+
+**Note:** Free-tier cloud services may experience cold-start delays after inactivity. This project is intended for educational and demonstration purposes, not real-world lending decisions. Use fictional borrower information when testing.
 
 
 
