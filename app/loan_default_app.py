@@ -140,7 +140,7 @@ else:
     st.subheader("Portfolio-Level Credit Risk Overview")
 
     PORTFOLIO_PATH = (
-        APP_DIR.parent / "data" / "processed" / "portfolio_results.csv"
+        APP_DIR.parent / "Data" / "processed" / "portfolio_results.csv"
     )
 
     if not PORTFOLIO_PATH.exists():
