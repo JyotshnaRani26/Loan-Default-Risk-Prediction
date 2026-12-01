@@ -1,0 +1,79 @@
+{
+    "reference_samples": 118936,
+    "current_samples": 29734,
+    "natural_feature_drift": {
+        "STABLE": 30
+    },
+    "simulated_feature_drift": {
+        "STABLE": 24,
+        "SIGNIFICANT DRIFT": 6
+    },
+    "simulation": {
+        "income_multiplier": 0.7,
+        "loan_amount_multiplier": 1.2,
+        "credit_score_reduction": 40,
+        "scenario_type": "synthetic_stress_test"
+    },
+    "natural_prediction_drift": {
+        "prediction_psi": 0.0007183356110431428,
+        "drift_status": "STABLE",
+        "reference_summary": {
+            "total_predictions": 118936,
+            "mean_default_probability": 0.24640885769595777,
+            "median_default_probability": 0.09589480236172676,
+            "probability_std": 0.3222289171006052,
+            "predicted_default_rate": 0.19423051052666981,
+            "low_risk_rate": 0.717949149122217,
+            "moderate_risk_rate": 0.11196778099145759,
+            "high_risk_rate": 0.02540021524181072,
+            "very_high_risk_rate": 0.1446828546445147
+        },
+        "current_summary": {
+            "total_predictions": 29734,
+            "mean_default_probability": 0.24715114619107803,
+            "median_default_probability": 0.0964827686548233,
+            "probability_std": 0.3235181970896873,
+            "predicted_default_rate": 0.1928432097935024,
+            "low_risk_rate": 0.7185713324813345,
+            "moderate_risk_rate": 0.11061411179121544,
+            "high_risk_rate": 0.024618282101298176,
+            "very_high_risk_rate": 0.14619627362615187
+        }
+    },
+    "simulated_prediction_drift": {
+        "prediction_psi": 1.5505436550101337,
+        "drift_status": "SIGNIFICANT DRIFT",
+        "reference_summary": {
+            "total_predictions": 118936,
+            "mean_default_probability": 0.24640885769595777,
+            "median_default_probability": 0.09589480236172676,
+            "probability_std": 0.3222289171006052,
+            "predicted_default_rate": 0.19423051052666981,
+            "low_risk_rate": 0.717949149122217,
+            "moderate_risk_rate": 0.11196778099145759,
+            "high_risk_rate": 0.02540021524181072,
+            "very_high_risk_rate": 0.1446828546445147
+        },
+        "current_summary": {
+            "total_predictions": 29734,
+            "mean_default_probability": 0.6502796078070794,
+            "median_default_probability": 0.8121313750743866,
+            "probability_std": 0.36493364169052867,
+            "predicted_default_rate": 0.706329454496536,
+            "low_risk_rate": 0.21571265218268648,
+            "moderate_risk_rate": 0.12850608730745947,
+            "high_risk_rate": 0.1162978408555862,
+            "very_high_risk_rate": 0.5394834196542678
+        }
+    },
+    "batch_inference_seconds": {
+        "reference": 1.1161435000103666,
+        "current": 0.3265700000047218,
+        "simulated": 0.33345859999826644
+    },
+    "average_processing_ms_per_record": {
+        "reference": 0.00938440421748139,
+        "current": 0.010983049707564465,
+        "simulated": 0.01121472388505638
+    }
+}

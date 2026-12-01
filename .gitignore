@@ -1,0 +1,63 @@
+
+# Python caches
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Datasets
+/Data/Raw/*
+/Data/processed/train_final.csv
+/Data/processed/test_final.csv
+
+# MLflow local storage
+mlflow.db
+mlflow.db-*
+mlruns/
+mlartifacts/
+
+# Monitoring logs
+monitoring/logs/
+*.log
+
+# Secrets and credentials
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+*.pem
+*.key
+
+# IDE and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Personal project notes
+*.docx
+
+# Temporary files
+*.tmp
+*.bak
+
+# Generated coverage reports
+coverage.xml
+
+# MLflow tracking database sidecar files
+mlflow.db-journal
+mlflow.db-wal
+mlflow.db-shm
+
+# Serialized temporary artifacts
+*.pkl.tmp

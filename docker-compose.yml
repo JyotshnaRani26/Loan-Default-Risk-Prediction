@@ -1,0 +1,73 @@
+
+services:
+
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      target: production
+
+    image: loan-default-risk:1.0
+    container_name: loan-default-api
+
+    command:
+      - python
+      - -m
+      - uvicorn
+      - api.main:app
+      - --host
+      - 0.0.0.0
+      - --port
+      - "8000"
+
+    ports:
+      - "127.0.0.1:8000:8000"
+
+    restart: unless-stopped
+
+    healthcheck:
+      test:
+        - CMD
+        - python
+        - -c
+        - "import urllib.request; urllib.request.urlopen('http://localhost:8000/health')"
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 30s
+
+
+  streamlit:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      target: production
+
+    image: loan-default-risk:1.0
+    container_name: loan-default-streamlit
+
+    command:
+      - python
+      - -m
+      - streamlit
+      - run
+      - app/loan_default_app.py
+      - --server.address=0.0.0.0
+      - --server.port=8501
+      - --server.headless=true
+
+    ports:
+      - "127.0.0.1:8501:8501"
+
+    restart: unless-stopped
+
+    healthcheck:
+      test:
+        - CMD
+        - python
+        - -c
+        - "import urllib.request; urllib.request.urlopen('http://localhost:8501/_stcore/health')"
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 30s
